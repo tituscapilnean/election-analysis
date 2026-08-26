@@ -1,0 +1,11 @@
+# Your personal voter profile stays local
+references/profile.md
+
+# Build artifacts
+*.skill
+
+# Cruft
+.DS_Store
+__pycache__/
+*.pyc
+node_modules/
