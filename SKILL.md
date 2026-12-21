@@ -1,6 +1,6 @@
 ---
 name: election-analysis
-description: Analyze election ballots, candidates, and ballot measures against the user's own stated decision framework, weighting execution credibility and office fit over partisan signaling. Use this skill whenever the user shares a voter information pamphlet, sample ballot, ballot measure, candidate statement, or voter guide, or asks for an opinion on a race, candidate, proposition, initiative, judge, or bond. Trigger on phrases like "analyze this election", "voter pamphlet", "sample ballot", "ballot measure", "Prop A/B/C", "who should I vote for", "election analysis", "candidate analysis", "explain this race", "is this measure good", or "what's on my ballot", and also on any uploaded document containing candidate statements, ballot propositions, or voter guide content even when no analysis is explicitly requested. Works for national, state, county, municipal, and special-district elections in any jurisdiction.
+description: Analyze elections, candidates and ballot measures against the user's own stated decision framework, weighting execution credibility and office fit over partisan signaling. Use whenever the user asks about a race, candidate, judge, bond or measure in any jurisdiction, or shares a ballot, voter pamphlet or candidate statement, even without asking for analysis.
 ---
 
 # Election Analysis Skill
@@ -146,14 +146,14 @@ End with one or two sentences on which contests actually matter most for outcome
 - **Never invent a record.** If a candidate's record cannot be verified, write "unverified" rather than inferring from party or biography.
 - **Never carry over a judgment from a prior cycle** without rechecking. Records change, and incumbents drift.
 
-Style constraints (formatting, banned words, em dash rules, length defaults) are voter-specific and live in the profile file, not here.
+Style constraints (tone, banned words, em dash rules) are voter-specific and live in the profile file, not here.
 
 ---
 
 ## Format Guidance
 
 ### Single-race deep dive
-- 400 to 800 words
+- Give each serious candidate a real case, and stop there
 - All serious candidates, brief mention of the rest
 - Clear recommendation plus one flagged prediction
 
@@ -164,7 +164,7 @@ Style constraints (formatting, banned words, em dash rules, length defaults) are
 - Ends with the summary table and stake ranking
 
 ### Quick gut check
-- 150 to 300 words
+- A few short paragraphs
 - Skip the full structure
 - Lead with the recommendation, then brief reasoning
 
